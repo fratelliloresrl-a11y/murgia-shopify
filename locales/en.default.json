@@ -801,6 +801,11 @@
           "ship_separately": {
             "many": "ship them separately"
           }
+        },
+        "bundle_removal_modal": {
+          "message": {
+            "many": "{{items}} are part of {{bundle}}. The bundle items will also be removed."
+          }
         }
       },
       "field_errors": {
